@@ -1,5 +1,0 @@
-experiment_name: baseline_v1
-model: LogisticRegression
-test_size: 0.2
-random_state: 42
-notes: ""
